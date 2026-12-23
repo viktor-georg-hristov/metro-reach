@@ -1,0 +1,4 @@
+service_id,date,exception_type
+WD,20270104,1
+WD,20270105,1
+WE,20270109,1

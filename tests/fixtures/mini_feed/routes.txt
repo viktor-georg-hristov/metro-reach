@@ -1,0 +1,4 @@
+route_id,route_short_name,route_long_name,route_type
+L1,L1,Alpha - Beta,1
+L2,L2,Beta - Gamma,1
+B1,B1,Test bus,3

@@ -1,0 +1,8 @@
+stop_id,stop_name,location_type,parent_station
+S1,Alpha,1,
+S1_A,Alpha,0,S1
+S2,Beta,1,
+S2_A,Beta,0,S2
+S2_B,Beta,0,S2
+S3,Gamma,1,
+S3_A,Gamma,0,S3
