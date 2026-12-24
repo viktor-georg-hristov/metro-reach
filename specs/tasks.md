@@ -23,7 +23,7 @@ A slice is finished only when all three are true. Status changes go in `log.md`.
   - Test first: none (exploration slice)
   - Done: a query lists the metro routes (`route_type = 1`); the grid opens in QGIS over Sofia
   - Know: Which table links routes to stop_times? Why do stops include platforms? Why is a 1 km grid too coarse?
-- [ ] **S1b Test harness** (1.5 h)
+- [x] **S1b Test harness** (1.5 h)
   - uv project, pytest, test database, mini fixture feed, GitHub Actions running tests on every push
   - Test first: one trivial test that connects to the test DB
   - Done: `uv run pytest` green locally and in CI
