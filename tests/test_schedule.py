@@ -10,3 +10,7 @@ def test_stations_per_line(run_sql):
 def test_transfer_stations(run_sql):
     rows = run_sql("transfer_stations.sql")
     assert [row[0] for row in rows] == ["S2"]
+
+def test_representative_weekday(run_sql):
+    rows = run_sql("representative_weekday.sql")
+    assert rows == [("20270104",)]
