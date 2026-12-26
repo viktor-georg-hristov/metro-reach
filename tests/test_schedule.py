@@ -6,3 +6,7 @@ def test_metro_routes(run_sql):
 def test_stations_per_line(run_sql):
     rows = run_sql("stations_per_line.sql")
     assert dict(rows) == {"L1": 2, "L2": 2}
+
+def test_transfer_stations(run_sql):
+    rows = run_sql("transfer_stations.sql")
+    assert [row[0] for row in rows] == ["S2"]
