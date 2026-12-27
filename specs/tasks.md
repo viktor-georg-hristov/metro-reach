@@ -1,4 +1,4 @@
-# Tasks: Metro Reach (ship 27 Dec 2026)
+# Tasks: Metro Reach (ship 2 Jan 2027)
 
 Each slice ends with something working. **Test first:** write these failing tests before the code.
 **Done:** it works, tests pass, it's committed. **Know:** I can answer without notes.
@@ -18,7 +18,7 @@ A slice is finished only when all three are true. Status changes go in `log.md`.
 
 ## Data in
 - [x] **S0 Setup.** Repo, .gitignore, Docker + PostGIS compose
-- [ ] **S1 Raw data in + grid check** (2 h)
+- [x] **S1 Raw data in + grid check** (2 h)
   - Download the GTFS feed and load the core tables; download a 100 m population grid tile covering Sofia (GHS-POP or WorldPop) and note resolution, year and licence in `spec.md`
   - Test first: none (exploration slice)
   - Done: a query lists the metro routes (`route_type = 1`); the grid opens in QGIS over Sofia
@@ -29,10 +29,10 @@ A slice is finished only when all three are true. Status changes go in `log.md`.
   - Done: `uv run pytest` green locally and in CI
   - Know: Why a separate test database? Why a hand-made fixture feed?
 - [ ] **S2 Schedule facts in SQL** (2.5 h)
-  - Pick the representative weekday from calendar + calendar_dates; stations per line, transfer stations, trains per hour, average headway (LAG)
+  - Pick the representative weekday from calendar_dates (the feed has no calendar file): the earliest date with the most common number of metro trips; stations per line, transfer stations, trains per hour, average headway (LAG)
   - Test first: on the mini fixture feed, the chosen day's service_ids and each query's result match answers worked out by hand
   - Done: queries in `sql/`, tests green
-  - Know: How do calendar and calendar_dates combine? Why does a WHERE on the right table break a LEFT JOIN? What does LAG do?
+  - Know: How does the query pick a normal weekday without a calendar file? Why does a WHERE on the right table break a LEFT JOIN? What does LAG do?
 - [ ] **S3 Proper loader** (2.5 h)
   - `uv run python -m metro.ingest`: dated raw copy, timeouts and retries, IDs as strings, times in seconds, idempotent
   - Test first: `parse_time('25:10:00') == 90600`; IDs keep leading zeros; loading twice gives identical row counts; a recorded download replays without network

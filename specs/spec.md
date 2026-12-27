@@ -9,7 +9,7 @@ A live web app that answers, with real data:
 2. Where are the biggest gaps?
 
 Portfolio goal: a finished, deployed product I can explain line by line in an interview.
-**Ship date: 27 Dec 2026.**
+**Ship date: 2 Jan 2027.**
 
 ## Users and stories
 - **Resident:** "I click my location and see whether I'm within a 10-minute walk of the metro."
@@ -46,4 +46,4 @@ Stretch only after all requirements ship: one comparison city, transit travel ti
 ## Data
 - Official Sofia GTFS static feed: https://gtfs.sofiatraffic.bg/api/v1/static
 - OpenStreetMap walking network via OSMnx, cropped to the area around the metro
-- Population: 100 m grid, GHS-POP (EU Global Human Settlement Layer) or WorldPop. Confirm in S1: resolution, year, licence. A 1 km grid is too coarse for a roughly 800 m walking radius.
+- Population: WorldPop R2025A v1, Bulgaria, 2026, 100 m grid (constrained, residents per cell). Licence CC BY 4.0, DOI 10.5258/SOTON/WP00839. A modelled estimate, not a count. The year 2026 matches the timetable. A 1 km grid is too coarse for a roughly 800 m walking radius.
