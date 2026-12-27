@@ -1,8 +1,9 @@
-route_id,service_id,trip_id
-L1,WD,L1_1
-L1,WD,L1_2
-L1,WD,L1_3
-L1,WE,L1_WE
-L2,WD,L2_1
-L2,WD,L2_2
-B1,WD,B1_1
+route_id,service_id,trip_id,trip_headsign
+L1,WD,L1_1,Beta
+L1,WD,L1_2,Beta
+L1,WD,L1_3,Beta
+L1,WD,L1_R,Alpha
+L1,WE,L1_WE,Beta
+L2,WD,L2_1,Gamma
+L2,WD,L2_2,Gamma
+B1,WD,B1_1,Bus
