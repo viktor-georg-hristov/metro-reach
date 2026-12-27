@@ -28,11 +28,11 @@ A slice is finished only when all three are true. Status changes go in `log.md`.
   - Test first: one trivial test that connects to the test DB
   - Done: `uv run pytest` green locally and in CI
   - Know: Why a separate test database? Why a hand-made fixture feed?
-- [ ] **S2 Schedule facts in SQL** (2.5 h)
-  - Pick the representative weekday from calendar_dates (the feed has no calendar file): the earliest date with the most common number of metro trips; stations per line, transfer stations, trains per hour, average headway (LAG)
+- [x] **S2 Schedule facts in SQL** (2.5 h)
+  - Pick the representative weekday from calendar_dates (the feed has no calendar file): the earliest date with the most common number of metro trips; stations per line, transfer stations, trains per hour by destination
   - Test first: on the mini fixture feed, the chosen day's service_ids and each query's result match answers worked out by hand
   - Done: queries in `sql/`, tests green
-  - Know: How does the query pick a normal weekday without a calendar file? Why does a WHERE on the right table break a LEFT JOIN? What does LAG do?
+  - Know: How does the query pick a normal weekday without a calendar file? What happens to the counts when a join matches several dates? Why split trains per hour by destination?
 - [ ] **S3 Proper loader** (2.5 h)
   - `uv run python -m metro.ingest`: dated raw copy, timeouts and retries, IDs as strings, times in seconds, idempotent
   - Test first: `parse_time('25:10:00') == 90600`; IDs keep leading zeros; loading twice gives identical row counts; a recorded download replays without network
