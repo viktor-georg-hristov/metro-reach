@@ -4,7 +4,7 @@ import zipfile
 from datetime import date
 from io import BytesIO
 from pathlib import Path
-
+from sqlalchemy import create_engine, text
 import requests
 
 FEED_URL = "https://gtfs.sofiatraffic.bg/api/v1/static"
@@ -42,3 +42,11 @@ def load(folder, engine, tables):
         df = pd.read_csv(folder / f"{table}.txt", dtype=str)
         df.to_sql(table, con=engine, if_exists='replace', index=False, schema='raw', method='multi', chunksize=1000)
         print(table, len(df))
+
+
+if __name__ == "__main__":
+    engine = create_engine("postgresql+pg8000://postgres:dev@localhost:5432/metro")
+    with engine.begin() as conn:
+        conn.execute(text("CREATE SCHEMA IF NOT EXISTS raw"))
+    folder = download(FEED_URL, "data/raw/gtfs_sofia")
+    load(folder, engine, tables)
