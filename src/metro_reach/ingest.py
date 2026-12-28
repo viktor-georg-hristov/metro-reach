@@ -1,3 +1,4 @@
+import pandas as pd
 import time
 import zipfile
 from datetime import date
@@ -32,3 +33,12 @@ def parse_time(time):
     m_sec = int(minutes) * 60
     total_seconds = h_sec + m_sec + int(seconds)
     return total_seconds
+
+
+tables = ['agency', 'calendar_dates','routes', 'stop_times', 'stops', 'trips']
+
+def load(folder, engine, tables):
+    for table in tables:
+        df = pd.read_csv(folder / f"{table}.txt", dtype=str)
+        df.to_sql(table, con=engine, if_exists='replace', index=False, schema='raw', method='multi', chunksize=1000)
+        print(table, len(df))
