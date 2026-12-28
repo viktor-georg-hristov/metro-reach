@@ -14,6 +14,7 @@ def run_sql():
 
     with engine.begin() as conn:
         conn.execute(text("CREATE SCHEMA IF NOT EXISTS raw"))
+        conn.execute(text("CREATE EXTENSION IF NOT EXISTS postgis"))
 
     for file in MINI_FEED.glob("*.txt"):
         df = pd.read_csv(file, dtype=str)

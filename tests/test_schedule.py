@@ -1,3 +1,8 @@
+from pathlib import Path
+
+import pytest
+from sqlalchemy import create_engine, text
+
 def test_metro_routes(run_sql):
     rows = run_sql("metro_routes.sql")
     lines = {row[0] for row in rows}
@@ -27,3 +32,33 @@ def test_trains_per_hour(run_sql):
         ("L2", "S3_A", "Gamma", "08", 1),
         ("L2", "S3_A", "Gamma", "24", 1),
     ]
+
+
+
+def test_one_row_per_station(run_sql):
+    rows = run_sql("stations.sql")
+    assert sorted(row[:2] for row in rows) == [
+        ("S1", "Alpha"),
+        ("S2", "Beta"),
+        ("S3", "Gamma"),
+    ]
+
+
+
+def test_distance_in_metres(run_sql):
+    run_sql("stations.sql")
+    engine = create_engine("postgresql+pg8000://postgres:dev@localhost:5432/metro_test")
+    query = Path("sql/stations.sql").read_text(encoding="utf-8").strip().rstrip(";")
+
+    def distance(a, b):
+        sql = f"""
+            WITH stations AS ({query})
+            SELECT ST_Distance(x.geom, y.geom)
+            FROM stations x, stations y
+            WHERE x.station_id = '{a}' AND y.station_id = '{b}'
+        """
+        with engine.connect() as conn:
+            return conn.execute(text(sql)).scalar()
+
+    assert distance("S1", "S2") == pytest.approx(1111, abs=5)
+    assert distance("S1", "S3") == pytest.approx(819, abs=5)
