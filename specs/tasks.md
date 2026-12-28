@@ -40,7 +40,7 @@ A slice is finished only when all three are true. Status changes go in `log.md`.
   - Know: Why keep raw files? What makes a load idempotent?
 
 ## Geography
-- [ ] **S4 Stations in PostGIS** (1.5 h)
+- [x] **S4 Stations in PostGIS** (1.5 h)
   - One point per station, GiST index, transformed to 32634
   - Test first: distance between two fixture points matches a hand-computed value in metres (within tolerance); platforms collapse to one station
   - Done: tests green; one real distance checked on a map
