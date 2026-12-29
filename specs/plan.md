@@ -48,14 +48,15 @@ Rules:
 - Tests never touch the network: downloads recorded once and replayed
 - Separate test database, small fixtures, never the real full feed
 - Floats compared with `pytest.approx`
-- **Deploy gate:** CI runs ruff → pytest (coverage ≥ 70% on core logic in `metro/`) → `dbt build` → export validation. Deploys run only if all pass.
+- **Deploy gate:** CI runs ruff → pytest (coverage ≥ 70% on core logic in `src/metro_reach/`, including a full `dbt build` on the mini feed) → check of the exported files. Deploys run only if all pass.
 
 ## Repo structure
 ```
 metro-reach/
-├── metro/              # ingest, isochrones, coverage, export
+├── src/metro_reach/    # ingest, stations, isochrones, coverage, export
+├── sql/                # S2 queries and the stations query
 ├── dbt/                # models/staging, models/marts, tests
-├── web/                # index.html, map.js, data/ (exported, built in CI)
+├── web/                # index.html, map.js, data/ (exported on my PC and committed: the real feed is too big for CI)
 ├── tests/              # unit/, integration/, fixtures/mini_feed/
 ├── specs/              # spec.md, plan.md, tasks.md, log.md
 ├── data/               # gitignored: raw/, staging/
@@ -66,7 +67,8 @@ metro-reach/
 
 ## Data model (marts)
 - `dim_station`: station_id, name, lines, geom
-- `fct_departures`: one scheduled metro departure per stop on the representative weekday
-- `station_service`: station_id, hour, trains
+- `stations`: station_id, name, geom (built by Python, feeds `dim_station`)
+- `fct_departures`: one scheduled metro departure per trip and station on the representative weekday, without the trip's last stop
+- `station_service`: station_id, line, headsign, hour, trains (split by direction)
 - `isochrones`: station_id, minutes (5/10/15), geom
 - `coverage`: scope (city, or line if not cut), minutes, residents_covered, pct

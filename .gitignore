@@ -1,5 +1,9 @@
-data/
+/data/
 .env
 .venv/
 __pycache__/
-data/
+.coverage
+dbt/target/
+dbt/logs/
+logs/
+web/stand-in/

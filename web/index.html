@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Metro Reach: who can walk to the Sofia metro?</title>
+  <meta name="description" content="How many Sofia residents can walk to a metro station in 5, 10 or 15 minutes.">
+  <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p id="stand-in" hidden>STAND-IN DATA: circles and invented numbers, for design only</p>
+
+  <main>
+    <section id="panel">
+      <h1>Metro Reach</h1>
+
+      <p id="headline" aria-live="polite">Loading…</p>
+
+      <label for="minutes">Walking time: <output id="minutes-label">10 minutes</output></label>
+      <input id="minutes" type="range" min="5" max="15" step="5" value="10" disabled>
+
+      <p id="place" aria-live="polite">Click the map to check a place, or a station to see its trains.</p>
+
+      <div id="station" hidden>
+        <h2 id="station-name"></h2>
+        <p id="station-lines"></p>
+        <label for="hour">Trains on a normal weekday, from</label>
+        <select id="hour"></select>
+        <table>
+          <thead><tr><th>Line</th><th>Towards</th><th>Trains</th></tr></thead>
+          <tbody id="trains"></tbody>
+        </table>
+      </div>
+
+      <footer>
+        Walking speed 80 m a minute, on real streets.
+        <a href="https://github.com/viktor-georg-hristov/metro-reach">Method and limits</a>.
+        Population: <a href="https://doi.org/10.5258/SOTON/WP00839">WorldPop 2026</a> (CC BY 4.0).
+        Timetable: Sofia public transport open data<span id="weekday"></span>.
+      </footer>
+    </section>
+
+    <div id="map"></div>
+  </main>
+
+  <script type="module" src="map.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+[run]
+source = metro_reach
+
+[report]
+exclude_also =
+    if __name__ == .__main__.:
+    def main

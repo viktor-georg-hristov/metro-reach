@@ -1,0 +1,13 @@
+# The local database from docker-compose.yml. Tests and CI set METRO_DB=metro_test.
+metro_reach:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: postgres
+      password: dev
+      dbname: "{{ env_var('METRO_DB', 'metro') }}"
+      schema: staging
+      threads: 4

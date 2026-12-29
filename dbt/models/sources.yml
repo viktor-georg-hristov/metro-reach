@@ -1,0 +1,49 @@
+version: 2
+
+sources:
+  # Loaded by metro_reach.ingest
+  - name: raw
+    tables:
+      - name: routes
+      - name: trips
+      - name: stop_times
+      - name: stops
+      - name: calendar_dates
+
+  # Built by the Python steps, which run before dbt
+  - name: python
+    schema: marts
+    tables:
+      - name: stations
+        columns:
+          - name: station_id
+            data_tests: [unique, not_null]
+
+      - name: isochrones
+        columns:
+          - name: station_id
+            data_tests:
+              - not_null
+              - relationships:
+                  arguments: {to: "source('python', 'stations')", field: station_id}
+          - name: minutes
+            data_tests:
+              - not_null
+              - accepted_values:
+                  arguments: {values: [5, 10, 15], quote: false}
+          - name: geom
+            data_tests: [not_null]
+
+      - name: coverage
+        columns:
+          - name: scope
+            data_tests:
+              - accepted_values:
+                  arguments: {values: [city]}
+          - name: minutes
+            data_tests:
+              - unique
+              - accepted_values:
+                  arguments: {values: [5, 10, 15], quote: false}
+          - name: pct
+            data_tests: [not_null]

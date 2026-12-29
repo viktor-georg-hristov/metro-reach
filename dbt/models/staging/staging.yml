@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: stg_routes
+    columns:
+      - name: route_id
+        data_tests: [unique, not_null]
+  - name: stg_trips
+    columns:
+      - name: trip_id
+        data_tests: [unique, not_null]
+  - name: stg_stop_times
+    columns:
+      - name: departure_seconds
+        data_tests: [not_null]
+      - name: stop_id
+        data_tests:
+          - relationships:
+              arguments: {to: "ref('stg_stops')", field: stop_id}
+  - name: stg_stops
+    columns:
+      - name: stop_id
+        data_tests: [unique, not_null]
+  - name: stg_representative_weekday
+    columns:
+      - name: service_date
+        data_tests: [unique, not_null]

@@ -1,0 +1,65 @@
+version: 2
+
+models:
+  - name: dim_station
+    description: One row per metro station.
+    columns:
+      - name: station_id
+        data_tests: [unique, not_null]
+      - name: name
+        data_tests: [not_null]
+
+  - name: fct_departures
+    description: One scheduled metro departure per trip and station on the representative weekday.
+    columns:
+      - name: departure_id
+        data_tests: [unique, not_null]
+      - name: station_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: "ref('dim_station')", field: station_id}
+
+  - name: station_service
+    description: Trains per hour by station, line and direction.
+    columns:
+      - name: trains
+        data_tests: [not_null]
+
+unit_tests:
+  - name: departures_skip_last_stop_and_other_days
+    description: >
+      Trip T1 runs on the chosen day and calls at A, B, C. Trip T2 runs on another day.
+      Only T1 leaving A and T1 leaving B count, and 24:10 falls in hour 24.
+    model: fct_departures
+    given:
+      - input: ref('stg_routes')
+        rows:
+          - {route_id: R1, line: M1}
+      - input: ref('stg_trips')
+        rows:
+          - {trip_id: T1, route_id: R1, service_id: WEEKDAY, headsign: C}
+          - {trip_id: T2, route_id: R1, service_id: WEEKEND, headsign: C}
+      - input: ref('stg_stops')
+        rows:
+          - {stop_id: a1, station_id: A}
+          - {stop_id: b1, station_id: B}
+          - {stop_id: c1, station_id: C}
+      - input: ref('stg_calendar_dates')
+        rows:
+          - {service_id: WEEKDAY, service_date: 2027-01-04}
+          - {service_id: WEEKEND, service_date: 2027-01-09}
+      - input: ref('stg_representative_weekday')
+        rows:
+          - {service_date: 2027-01-04}
+      - input: ref('stg_stop_times')
+        rows:
+          - {trip_id: T1, stop_id: a1, stop_sequence: 1, departure_seconds: 86100}
+          - {trip_id: T1, stop_id: b1, stop_sequence: 2, departure_seconds: 87000}
+          - {trip_id: T1, stop_id: c1, stop_sequence: 3, departure_seconds: 87300}
+          - {trip_id: T2, stop_id: a1, stop_sequence: 1, departure_seconds: 30000}
+          - {trip_id: T2, stop_id: b1, stop_sequence: 2, departure_seconds: 30300}
+    expect:
+      rows:
+        - {trip_id: T1, station_id: A, departure_hour: 23}
+        - {trip_id: T1, station_id: B, departure_hour: 24}

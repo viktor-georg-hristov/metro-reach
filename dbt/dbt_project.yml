@@ -1,0 +1,16 @@
+name: metro_reach
+version: "1.0.0"
+profile: metro_reach
+
+flags:
+  send_anonymous_usage_stats: false
+
+# Everything is a table, not a view: the loader drops and recreates the raw
+# tables, and Postgres refuses to drop a table that a view depends on.
+models:
+  metro_reach:
+    +materialized: table
+    staging:
+      +schema: staging
+    marts:
+      +schema: marts
