@@ -1,7 +1,8 @@
 import networkx as nx
 import pytest
+from shapely.geometry import Point
 
-from metro_reach.isochrones import reachable
+from metro_reach.isochrones import reachable, walking_area
 
 
 @pytest.fixture
@@ -40,3 +41,21 @@ def test_distances_are_the_shortest(town):
 
 def test_ten_minutes_contains_five(town):
     assert set(reachable(town, "station", 400)) <= set(reachable(town, "station", 800))
+
+
+
+
+def test_walking_area_follows_reachable_streets():
+    # a -100- b -900- c, all on one straight line
+    g = nx.MultiDiGraph(crs="EPSG:32634")
+    for name, x in [("a", 0), ("b", 100), ("c", 1000)]:
+        g.add_node(name, x=x, y=0)
+    for u, v, metres in [("a", "b", 100), ("b", "c", 900)]:
+        g.add_edge(u, v, length=metres)
+        g.add_edge(v, u, length=metres)
+
+    area = walking_area(g, {"a": 0, "b": 100})
+
+    assert area.contains(Point(50, 40))
+    assert not area.contains(Point(50, 60))
+    assert not area.contains(Point(500, 0))

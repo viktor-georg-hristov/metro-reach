@@ -20,6 +20,12 @@ def reachable(graph, source, cutoff):
             heapq.heappush(to_visit, (counter, neighbour))
     return finished
 
+def walking_area(graph, places):
+    small_graph = graph.subgraph(places)
+    lines = ox.graph_to_gdfs(small_graph, nodes=False)
+    thick = lines.buffer(50)
+    return thick.union_all()
+
 
 if __name__ == "__main__":
     engine = create_engine("postgresql+psycopg://postgres:dev@localhost:5432/metro")
