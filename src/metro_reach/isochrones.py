@@ -1,8 +1,11 @@
 import heapq
+
+import geopandas as gpd
 import osmnx as ox
 from sqlalchemy import create_engine
 
 from metro_reach.streets import load_streets, read_stations
+
 
 def reachable(graph, source, cutoff):
     finished = {}
@@ -20,6 +23,7 @@ def reachable(graph, source, cutoff):
             heapq.heappush(to_visit, (counter, neighbour))
     return finished
 
+
 def walking_area(graph, places):
     small_graph = graph.subgraph(places)
     lines = ox.graph_to_gdfs(small_graph, nodes=False)
@@ -32,8 +36,16 @@ if __name__ == "__main__":
     stations = read_stations(engine)
     streets = load_streets(stations)
 
-    station = stations.iloc[0]
-    start = ox.distance.nearest_nodes(streets, station.geom.x, station.geom.y)
-    print(station["name"])
-    for metres in [400,800,1200]:
-        print(len(reachable(streets, start, metres)), "crossings reachable in", metres, "metres")
+    rows = []
+    for station in stations.itertuples():
+        start = ox.distance.nearest_nodes(streets, station.geom.x, station.geom.y)
+        for minutes in [5, 10, 15]:
+            metres = minutes * 80
+            places = reachable(streets, start, metres)
+            area = walking_area(streets, places)
+            rows.append({"station_id": station.station_id, "minutes": minutes, "geom": area})
+        print(station.name, "done")
+
+    table = gpd.GeoDataFrame(rows, geometry="geom", crs="EPSG:32634")
+    table.to_postgis("isochrones", engine, schema="marts", if_exists="replace", index=False)
+    print(len(table), "rows saved")
