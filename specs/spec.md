@@ -11,6 +11,15 @@ A live web app that answers, with real data:
 Portfolio goal: a finished, deployed product I can explain line by line in an interview.
 **Ship date: 2 Jan 2027.**
 
+## Result (29 Dec 2026)
+| Walk | Residents | Share |
+|---|---|---|
+| 5 min | 117,006 | 8.9% |
+| 10 min | 356,863 | 27.0% |
+| 15 min | 533,976 | 40.4% |
+
+With 800 m circles instead of streets, the 10-minute share would be 36.8%.
+
 ## Users and stories
 - **Resident:** "I click my location and see whether I'm within a 10-minute walk of the metro."
 - **Curious citizen / journalist:** "I see the city-wide coverage figure and which areas are left out."
@@ -41,9 +50,12 @@ Stretch only after all requirements ship: one comparison city, transit travel ti
 - Walking speed 80 m/min (about 4.8 km/h), the same for everyone
 - OSM walking network is complete enough for Sofia
 - Population spread evenly within each 100 m cell (area weighting)
+- "Sofia" is the whole municipality (Столична община), border from OpenStreetMap relation 7276261
+- A walk starts at one point per station, not at each entrance, so the figures are probably a little low
+- A walking area is the streets between reachable crossings, widened by 50 m on each side
 - Schedule = one representative weekday from the GTFS feed
 
 ## Data
 - Official Sofia GTFS static feed: https://gtfs.sofiatraffic.bg/api/v1/static
 - OpenStreetMap walking network via OSMnx, cropped to the area around the metro
-- Population: WorldPop R2025A v1, Bulgaria, 2026, 100 m grid (constrained, residents per cell). Licence CC BY 4.0, DOI 10.5258/SOTON/WP00839. A modelled estimate, not a count. The year 2026 matches the timetable. A 1 km grid is too coarse for a roughly 800 m walking radius.
+- Population: WorldPop R2025A v1, Bulgaria, 2026, 100 m grid (constrained, residents per cell). Licence CC BY 4.0, DOI 10.5258/SOTON/WP00839. A modelled estimate, not a count. Its total for the municipality is 1,320,485, against 1,303,813 from NSI (31 Dec 2025). The year 2026 matches the timetable. A 1 km grid is too coarse for a roughly 800 m walking radius.
