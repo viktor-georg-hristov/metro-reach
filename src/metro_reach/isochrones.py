@@ -1,5 +1,8 @@
 import heapq
+import osmnx as ox
+from sqlalchemy import create_engine
 
+from metro_reach.streets import load_streets, read_stations
 
 def reachable(graph, source, cutoff):
     finished = {}
@@ -16,3 +19,15 @@ def reachable(graph, source, cutoff):
             counter = distance + metres
             heapq.heappush(to_visit, (counter, neighbour))
     return finished
+
+
+if __name__ == "__main__":
+    engine = create_engine("postgresql+psycopg://postgres:dev@localhost:5432/metro")
+    stations = read_stations(engine)
+    streets = load_streets(stations)
+
+    station = stations.iloc[0]
+    start = ox.distance.nearest_nodes(streets, station.geom.x, station.geom.y)
+    print(station["name"])
+    for metres in [400,800,1200]:
+        print(len(reachable(streets, start, metres)), "crossings reachable in", metres, "metres")
