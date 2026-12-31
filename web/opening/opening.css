@@ -1,0 +1,35 @@
+/* The opening screen: the name rises letter by letter while Sofia's streets connect. */
+#opening {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #0f2650;
+  cursor: pointer;
+  transition: opacity 0.5s ease;
+}
+#opening.leaving { opacity: 0; pointer-events: none; }
+
+#opening svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+#opening .street {
+  stroke-dasharray: 1 2;
+  animation: opening-draw 1s cubic-bezier(0.3, 0, 0.3, 1) backwards;
+}
+#opening .stops { animation: opening-fade 0.6s ease 2.3s backwards; }
+
+#opening p {
+  position: relative;
+  display: flex;
+  margin: 0;
+  color: #ffffff;
+  font: 800 21vw/1 "Sofia Sans", system-ui, sans-serif;
+}
+/* Each letter hides below its own box, then rises into it. */
+#opening p span { overflow: hidden; padding: 0.06em 0.03em 0.02em; margin: 0 -0.04em; }
+#opening p b { display: block; font-weight: inherit; animation: opening-rise 0.6s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+
+@keyframes opening-draw { from { stroke-dashoffset: 1.01; } }
+@keyframes opening-fade { from { opacity: 0; } }
+@keyframes opening-rise { from { transform: translateY(105%); } }

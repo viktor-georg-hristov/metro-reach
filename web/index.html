@@ -1,47 +1,73 @@
 <!doctype html>
-<html lang="en">
+<html lang="bg">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Metro Reach: who can walk to the Sofia metro?</title>
-  <meta name="description" content="How many Sofia residents can walk to a metro station in 5, 10 or 15 minutes.">
+  <title>Metrodex: колко далеч е метрото от теб?</title>
+  <meta name="description" content="Кой може да стигне пеша до софийското метро за 5, 10 или 15 минути. Who can walk to the Sofia metro in 5, 10 or 15 minutes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;600;800&display=swap">
   <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="opening/opening.css">
 </head>
 <body>
   <p id="stand-in" hidden>STAND-IN DATA: circles and invented numbers, for design only</p>
 
   <main>
-    <section id="panel">
-      <h1>Metro Reach</h1>
+    <div id="map"></div>
 
-      <p id="headline" aria-live="polite">Loading…</p>
-
-      <label for="minutes">Walking time: <output id="minutes-label">10 minutes</output></label>
-      <input id="minutes" type="range" min="5" max="15" step="5" value="10" disabled>
-
-      <p id="place" aria-live="polite">Click the map to check a place, or a station to see its trains.</p>
-
-      <div id="station" hidden>
-        <h2 id="station-name"></h2>
-        <p id="station-lines"></p>
-        <label for="hour">Trains on a normal weekday, from</label>
-        <select id="hour"></select>
-        <table>
-          <thead><tr><th>Line</th><th>Towards</th><th>Trains</th></tr></thead>
-          <tbody id="trains"></tbody>
-        </table>
+    <!-- Words come from words.mjs: data-word is the text, data-label is the name read aloud. -->
+    <section id="answer" aria-live="polite">
+      <div id="start">
+        <h1 data-word="ask"></h1>
+        <p data-word="how"></p>
       </div>
-
-      <footer>
-        Walking speed 80 m a minute, on real streets.
-        <a href="https://github.com/viktor-georg-hristov/metro-reach">Method and limits</a>.
-        Population: <a href="https://doi.org/10.5258/SOTON/WP00839">WorldPop 2026</a> (CC BY 4.0).
-        Timetable: Sofia public transport open data<span id="weekday"></span>.
-      </footer>
+      <div id="result" hidden>
+        <button id="close" type="button" data-label="close">×</button>
+        <h2 id="result-title"></h2>
+        <p id="result-text"></p>
+        <div id="trains" hidden>
+          <label><span data-word="weekday"></span> <select id="hour"></select></label>
+          <ul id="directions"></ul>
+          <p class="small" id="timetable"></p>
+        </div>
+      </div>
     </section>
 
-    <div id="map"></div>
+    <nav id="top">
+      <select id="find" data-label="find"></select>
+      <button id="language" type="button"></button>
+    </nav>
+
+    <section id="reach">
+      <div id="minutes" role="group" data-label="walk">
+        <button type="button" value="5"><b>5</b><span data-word="min"></span></button>
+        <button type="button" value="10"><b>10</b><span data-word="min"></span></button>
+        <button type="button" value="15"><b>15</b><span data-word="min"></span></button>
+      </div>
+      <strong id="percent"></strong>
+      <span id="people"></span>
+    </section>
+
+    <ul id="legend">
+      <li><i class="near"></i><span id="legend-near"></span></li>
+      <li><i class="far"></i><span data-word="far"></span></li>
+    </ul>
+
+    <footer>
+      <span>
+        <span data-word="source"></span>
+        <a href="https://doi.org/10.5258/SOTON/WP00839">WorldPop 2026</a> (CC BY 4.0).
+        <a href="https://github.com/viktor-georg-hristov/metro-reach" data-word="method"></a>
+      </span>
+      <span>
+        <a href="https://openfreemap.org">OpenFreeMap</a>
+        <a href="https://www.openmaptiles.org/">© OpenMapTiles</a>
+        <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a>
+      </span>
+    </footer>
   </main>
 
   <script type="module" src="map.js"></script>

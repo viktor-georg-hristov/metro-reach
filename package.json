@@ -1,0 +1,11 @@
+{
+  "name": "metrodex",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/web/logic.test.mjs && playwright test",
+    "look": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

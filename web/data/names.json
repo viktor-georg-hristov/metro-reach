@@ -1,0 +1,254 @@
+{
+  "stations": {
+    "M0St": {
+      "bg": "Обеля",
+      "en": "Obelya"
+    },
+    "M10St": {
+      "bg": "Ф. Жолио-Кюри",
+      "en": "Joliot-Curie"
+    },
+    "M11St": {
+      "bg": "Г. М. Димитров",
+      "en": "G. M. Dimitrov"
+    },
+    "M12St": {
+      "bg": "Мусагеница",
+      "en": "Musagenitsa"
+    },
+    "M13St": {
+      "bg": "Младост I",
+      "en": "Mladost I"
+    },
+    "M14St": {
+      "bg": "Александър Малинов",
+      "en": "Aleksandar Malinov"
+    },
+    "M15St": {
+      "bg": "Акад. Александър Теодоров-Балан",
+      "en": "Acad. Aleksandar Teodorov-Balan"
+    },
+    "M16St": {
+      "bg": "Бизнес парк",
+      "en": "Business Park"
+    },
+    "M18St": {
+      "bg": "Младост III",
+      "en": "Mladost III"
+    },
+    "M19St": {
+      "bg": "ИЕЦ – Цариградско шосе",
+      "en": "Inter Expo Center – Tsarigradsko Shose"
+    },
+    "M1St": {
+      "bg": "Сливница",
+      "en": "Slivnitsa"
+    },
+    "M201St": {
+      "bg": "Ломско шосе",
+      "en": "Lomsko Shose"
+    },
+    "M202St": {
+      "bg": "Бели Дунав",
+      "en": "Beli Dunav"
+    },
+    "M203St": {
+      "bg": "Надежда",
+      "en": "Nadezhda"
+    },
+    "M204St": {
+      "bg": "Хан Кубрат",
+      "en": "Han Kubrat"
+    },
+    "M205St": {
+      "bg": "Княгиня Мария Луиза",
+      "en": "Knyaginya Maria Luiza"
+    },
+    "M206St": {
+      "bg": "Централна жп гара",
+      "en": "Central Railway Station"
+    },
+    "M207St": {
+      "bg": "Лъвов мост",
+      "en": "Lavov Most"
+    },
+    "M208St": {
+      "bg": "Сердика II",
+      "en": "Serdika II"
+    },
+    "M209St": {
+      "bg": "НДК",
+      "en": "NDK"
+    },
+    "M20St": {
+      "bg": "Дружба",
+      "en": "Druzhba"
+    },
+    "M210St": {
+      "bg": "Европейски съюз",
+      "en": "European Union"
+    },
+    "M211St": {
+      "bg": "Джеймс Баучер",
+      "en": "James Bourchier"
+    },
+    "M212St": {
+      "bg": "Витоша",
+      "en": "Vitosha"
+    },
+    "M21St": {
+      "bg": "Искърско шосе",
+      "en": "Iskarsko Shose"
+    },
+    "M22St": {
+      "bg": "Софийска Света гора",
+      "en": "Sofiyska Sveta Gora"
+    },
+    "M23St": {
+      "bg": "Летище София",
+      "en": "Sofia Airport"
+    },
+    "M2St": {
+      "bg": "Люлин",
+      "en": "Lyulin"
+    },
+    "M302St": {
+      "bg": "Генерал Владимир Вазов",
+      "en": "General Vladimir Vazov"
+    },
+    "M303St": {
+      "bg": "Бесарабия",
+      "en": "Besarabia"
+    },
+    "M304St": {
+      "bg": "Стадион Георги Аспарухов",
+      "en": "Georgi Asparuhov Stadium"
+    },
+    "M305St": {
+      "bg": "Хаджи Димитър",
+      "en": "Hadzhi Dimitar"
+    },
+    "M306St": {
+      "bg": "Театрална",
+      "en": "Teatralna"
+    },
+    "M309St": {
+      "bg": "Патриарх Евтимий",
+      "en": "Patriarh Evtimiy"
+    },
+    "M310St": {
+      "bg": "НДК II",
+      "en": "NDK II"
+    },
+    "M311St": {
+      "bg": "Медицински университет",
+      "en": "Medical University"
+    },
+    "M312St": {
+      "bg": "България",
+      "en": "Bulgaria"
+    },
+    "M314St": {
+      "bg": "Цар Борис III",
+      "en": "Tsar Boris III"
+    },
+    "M315St": {
+      "bg": "Овча купел",
+      "en": "Ovcha Kupel"
+    },
+    "M316St": {
+      "bg": "Мизия",
+      "en": "Mizia"
+    },
+    "M317St": {
+      "bg": "Овча купел 2",
+      "en": "Ovcha Kupel 2"
+    },
+    "M318St": {
+      "bg": "Горна баня",
+      "en": "Gorna Banya"
+    },
+    "M3St": {
+      "bg": "Западен парк",
+      "en": "Zapaden Park"
+    },
+    "M4St": {
+      "bg": "Вардар",
+      "en": "Vardar"
+    },
+    "M5St": {
+      "bg": "Константин Величков",
+      "en": "Konstantin Velichkov"
+    },
+    "M6St": {
+      "bg": "Опълченска",
+      "en": "Opalchenska"
+    },
+    "M7St": {
+      "bg": "Сердика",
+      "en": "Serdika"
+    },
+    "M9St": {
+      "bg": "Стадион Васил Левски",
+      "en": "Vasil Levski Stadium"
+    },
+    "OMSt": {
+      "bg": "Орлов мост",
+      "en": "Orlov Most"
+    },
+    "SUSt": {
+      "bg": "СУ „Св. Климент Охридски“",
+      "en": "Sofia University St. Kliment Ohridski"
+    }
+  },
+  "headsigns": {
+    "ВИТОША": {
+      "bg": "Витоша",
+      "en": "Vitosha"
+    },
+    "БИЗНЕС ПАРК": {
+      "bg": "Бизнес парк",
+      "en": "Business Park"
+    },
+    "СЛИВНИЦА": {
+      "bg": "Сливница",
+      "en": "Slivnitsa"
+    },
+    "КОНСТАНТИН ВЕЛИЧКОВ": {
+      "bg": "Константин Величков",
+      "en": "Konstantin Velichkov"
+    },
+    "ЛЕТИЩЕ СОФИЯ": {
+      "bg": "Летище София",
+      "en": "Sofia Airport"
+    },
+    "МЛАДОСТ I": {
+      "bg": "Младост I",
+      "en": "Mladost I"
+    },
+    "ОБЕЛЯ": {
+      "bg": "Обеля",
+      "en": "Obelya"
+    },
+    "ГОРНА БАНЯ": {
+      "bg": "Горна баня",
+      "en": "Gorna Banya"
+    },
+    "ЦАР БОРИС III": {
+      "bg": "Цар Борис III",
+      "en": "Tsar Boris III"
+    },
+    "ГЕНЕРАЛ ВЛАДИМИР ВАЗОВ": {
+      "bg": "Генерал Владимир Вазов",
+      "en": "General Vladimir Vazov"
+    },
+    "ХАДЖИ ДИМИТЪР": {
+      "bg": "Хаджи Димитър",
+      "en": "Hadzhi Dimitar"
+    },
+    "ОВЧА КУПЕЛ": {
+      "bg": "Овча купел",
+      "en": "Ovcha Kupel"
+    }
+  }
+}

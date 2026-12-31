@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 860" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<g fill="none" stroke="#33568f" stroke-width="2.4" stroke-linejoin="round">
+<path class="street" pathLength="1" d="M666,392 667,395 674,398 677,402 691,407" style="animation-delay:0.01s; animation-duration: 0.52s"></path>
+<path class="street" pathLength="1" d="M674,403 667,413 651,426 648,449" style="animation-delay:0.03s; animation-duration: 0.58s"></path>
+<path class="street" pathLength="1" d="M653,384 660,384 733,374 770,384 773,388 780,390 826,434 832,446 829,459 821,466 806,509" style="animation-delay:0.05s; animation-duration: 1.11s"></path>
+<path class="street" pathLength="1" d="M701,395 695,356 690,345 688,328" style="animation-delay:0.06s; animation-duration: 0.61s"></path>
+<path class="street" pathLength="1" d="M703,390 740,392" style="animation-delay:0.06s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M702,398 744,404 745,413" style="animation-delay:0.06s; animation-duration: 0.57s"></path>
+<path class="street" pathLength="1" d="M632,389 615,384 602,382" style="animation-delay:0.09s; animation-duration: 0.52s"></path>
+<path class="street" pathLength="1" d="M715,432 725,440 790,477 800,489 826,494 855,511 869,515" style="animation-delay:0.13s; animation-duration: 0.87s"></path>
+<path class="street" pathLength="1" d="M692,324 694,324 698,321 701,314 710,304 720,281 733,270 737,254 737,246 734,242" style="animation-delay:0.15s; animation-duration: 0.69s"></path>
+<path class="street" pathLength="1" d="M708,331 725,330 754,309 795,303 806,303 821,309 825,313 830,314 834,319 847,321" style="animation-delay:0.15s; animation-duration: 0.81s"></path>
+<path class="street" pathLength="1" d="M680,461 682,462 688,495 692,506 696,508" style="animation-delay:0.15s; animation-duration: 0.57s"></path>
+<path class="street" pathLength="1" d="M665,464 671,476 668,496 666,500 666,508" style="animation-delay:0.16s; animation-duration: 0.56s"></path>
+<path class="street" pathLength="1" d="M606,430 594,415 591,406" style="animation-delay:0.17s; animation-duration: 0.52s"></path>
+<path class="street" pathLength="1" d="M625,454 611,472 610,477" style="animation-delay:0.17s; animation-duration: 0.51s"></path>
+<path class="street" pathLength="1" d="M701,312 696,310 667,288 610,258 601,259 539,290 510,301" style="animation-delay:0.18s; animation-duration: 0.96s"></path>
+<path class="street" pathLength="1" d="M593,418 578,430 557,442 493,489" style="animation-delay:0.18s; animation-duration: 0.74s"></path>
+<path class="street" pathLength="1" d="M599,344 596,351 592,352 552,343 542,340 525,337 498,320" style="animation-delay:0.19s; animation-duration: 0.72s"></path>
+<path class="street" pathLength="1" d="M583,377 550,370 548,368" style="animation-delay:0.20s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M584,370 553,363" style="animation-delay:0.20s; animation-duration: 0.53s"></path>
+<path class="street" pathLength="1" d="M604,330 605,322 599,320 596,317 584,292" style="animation-delay:0.20s; animation-duration: 0.56s"></path>
+<path class="street" pathLength="1" d="M631,474 623,475 615,479 596,479 587,480 567,489 564,489" style="animation-delay:0.20s; animation-duration: 0.62s"></path>
+<path class="street" pathLength="1" d="M633,475 635,476 636,546 627,568 623,596" style="animation-delay:0.20s; animation-duration: 0.75s"></path>
+<path class="street" pathLength="1" d="M711,305 733,299 740,295 757,283 778,271 801,265 829,247 836,241 842,239 947,171 958,158 1008,122 1074,59 1084,45 1089,34" style="animation-delay:0.20s; animation-duration: 1.57s"></path>
+<path class="street" pathLength="1" d="M772,392 771,441" style="animation-delay:0.21s; animation-duration: 0.57s"></path>
+<path class="street" pathLength="1" d="M656,498 678,500 690,505" style="animation-delay:0.23s; animation-duration: 0.53s"></path>
+<path class="street" pathLength="1" d="M773,343 768,338 766,310" style="animation-delay:0.24s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M603,480 602,485 595,494 589,516" style="animation-delay:0.24s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M745,302 742,302 734,296 716,266 705,260 666,232 645,226 626,225" style="animation-delay:0.24s; animation-duration: 0.80s"></path>
+<path class="street" pathLength="1" d="M604,300 580,315 573,320" style="animation-delay:0.24s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M788,360 803,359 824,354 843,340 850,338 857,332 899,330 917,340" style="animation-delay:0.26s; animation-duration: 0.78s"></path>
+<path class="street" pathLength="1" d="M732,505 746,521 758,531" style="animation-delay:0.28s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M804,385 819,378 839,375" style="animation-delay:0.28s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M718,265 727,249 734,241 741,219 735,169 735,158 749,120 754,114 755,110 765,100 772,74" style="animation-delay:0.29s; animation-duration: 0.94s"></path>
+<path class="street" pathLength="1" d="M553,453 552,449 548,446 529,414 534,375 533,367 491,359 480,359 449,364" style="animation-delay:0.29s; animation-duration: 0.88s"></path>
+<path class="street" pathLength="1" d="M804,350 807,360 808,370 812,378" style="animation-delay:0.29s; animation-duration: 0.52s"></path>
+<path class="street" pathLength="1" d="M799,331 784,307" style="animation-delay:0.30s; animation-duration: 0.52s"></path>
+<path class="street" pathLength="1" d="M591,277 593,281 591,285 582,292 559,304" style="animation-delay:0.30s; animation-duration: 0.56s"></path>
+<path class="street" pathLength="1" d="M787,302 788,298 797,290 803,288 810,282" style="animation-delay:0.31s; animation-duration: 0.53s"></path>
+<path class="street" pathLength="1" d="M550,311 548,324 542,326 468,275" style="animation-delay:0.32s; animation-duration: 0.71s"></path>
+<path class="street" pathLength="1" d="M609,257 610,248 624,225" style="animation-delay:0.32s; animation-duration: 0.53s"></path>
+<path class="street" pathLength="1" d="M598,520 595,520 587,517 568,518" style="animation-delay:0.32s; animation-duration: 0.52s"></path>
+<path class="street" pathLength="1" d="M529,351 518,346 498,340 496,341" style="animation-delay:0.32s; animation-duration: 0.53s"></path>
+<path class="street" pathLength="1" d="M523,404 519,404 500,396 486,396 484,395 470,393 450,386 441,386 437,389 417,406 408,410 403,415 398,415 397,409 408,400 407,389" style="animation-delay:0.32s; animation-duration: 0.85s"></path>
+<path class="street" pathLength="1" d="M561,497 564,504 569,529 562,573 562,585 578,610 586,619" style="animation-delay:0.33s; animation-duration: 0.76s"></path>
+<path class="street" pathLength="1" d="M696,544 692,545 686,550 663,560 660,560 641,569 628,573" style="animation-delay:0.33s; animation-duration: 0.63s"></path>
+<path class="street" pathLength="1" d="M596,248 604,219 608,180 620,152 622,151" style="animation-delay:0.35s; animation-duration: 0.69s"></path>
+<path class="street" pathLength="1" d="M822,470 838,473 849,479" style="animation-delay:0.36s; animation-duration: 0.52s"></path>
+<path class="street" pathLength="1" d="M665,561 666,570 659,582 646,588 635,600 631,602" style="animation-delay:0.36s; animation-duration: 0.59s"></path>
+<path class="street" pathLength="1" d="M534,500 518,495 513,495 493,522" style="animation-delay:0.38s; animation-duration: 0.58s"></path>
+<path class="street" pathLength="1" d="M847,422 850,426 856,446 860,483 849,504" style="animation-delay:0.38s; animation-duration: 0.66s"></path>
+<path class="street" pathLength="1" d="M494,394 489,354 487,349" style="animation-delay:0.38s; animation-duration: 0.56s"></path>
+<path class="street" pathLength="1" d="M773,548 775,550 779,563 789,576 790,584 803,609 804,631 806,640 805,652 799,657 798,663 781,685 777,705 778,731 783,761 787,773 795,784 798,793" style="animation-delay:0.40s; animation-duration: 1.08s"></path>
+<path class="street" pathLength="1" d="M539,522 562,546 564,546" style="animation-delay:0.40s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M570,234 535,235 533,234" style="animation-delay:0.40s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M866,316 891,312 895,313" style="animation-delay:0.44s; animation-duration: 0.52s"></path>
+<path class="street" pathLength="1" d="M641,186 663,149" style="animation-delay:0.45s; animation-duration: 0.55s"></path>
+<path class="street" pathLength="1" d="M861,485 886,488 887,497 889,502" style="animation-delay:0.45s; animation-duration: 0.55s"></path>
+<path class="street" pathLength="1" d="M493,501 493,502 549,559 554,566 560,571" style="animation-delay:0.45s; animation-duration: 0.68s"></path>
+<path class="street" pathLength="1" d="M623,186 626,159 624,148 627,134 629,98 635,88 637,57 642,33" style="animation-delay:0.45s; animation-duration: 0.82s"></path>
+<path class="street" pathLength="1" d="M637,600 648,607 669,609 670,611 672,629 690,643 693,647 700,650" style="animation-delay:0.45s; animation-duration: 0.66s"></path>
+<path class="street" pathLength="1" d="M552,567 535,584 532,592" style="animation-delay:0.46s; animation-duration: 0.53s"></path>
+<path class="street" pathLength="1" d="M880,456 872,484" style="animation-delay:0.46s; animation-duration: 0.52s"></path>
+<path class="street" pathLength="1" d="M607,184 593,175 587,174 583,176 541,178 532,186 508,213" style="animation-delay:0.46s; animation-duration: 0.73s"></path>
+<path class="street" pathLength="1" d="M474,487 457,469 418,443 403,444" style="animation-delay:0.47s; animation-duration: 0.66s"></path>
+<path class="street" pathLength="1" d="M791,579 795,580 816,601 817,604 820,607" style="animation-delay:0.48s; animation-duration: 0.55s"></path>
+<path class="street" pathLength="1" d="M521,227 511,220 503,212 502,207" style="animation-delay:0.48s; animation-duration: 0.52s"></path>
+<path class="street" pathLength="1" d="M445,378 400,389 372,399 350,397 332,400 296,395 274,396 237,393" style="animation-delay:0.49s; animation-duration: 0.95s"></path>
+<path class="street" pathLength="1" d="M702,619 696,626 690,629 684,629 677,624 631,623 623,621 608,623 600,620 574,622 561,617 549,606 545,605 506,579" style="animation-delay:0.49s; animation-duration: 0.96s"></path>
+<path class="street" pathLength="1" d="M473,504 460,516 453,519 438,532" style="animation-delay:0.49s; animation-duration: 0.56s"></path>
+<path class="street" pathLength="1" d="M546,197 529,176" style="animation-delay:0.50s; animation-duration: 0.51s"></path>
+<path class="street" pathLength="1" d="M584,172 583,170 543,151" style="animation-delay:0.51s; animation-duration: 0.56s"></path>
+<path class="street" pathLength="1" d="M758,613 762,623 762,635 754,637 753,655 745,679 743,708 715,756 708,762" style="animation-delay:0.51s; animation-duration: 0.85s"></path>
+<path class="street" pathLength="1" d="M458,272 451,279 440,296 434,301" style="animation-delay:0.52s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M462,264 480,187 481,184 488,185" style="animation-delay:0.53s; animation-duration: 0.66s"></path>
+<path class="street" pathLength="1" d="M851,563 850,566 846,628 849,631 849,634 841,640 840,675 842,678" style="animation-delay:0.53s; animation-duration: 0.74s"></path>
+<path class="street" pathLength="1" d="M460,518 452,540 450,557 433,607 432,616" style="animation-delay:0.53s; animation-duration: 0.69s"></path>
+<path class="street" pathLength="1" d="M451,277 443,273 430,263 423,265" style="animation-delay:0.53s; animation-duration: 0.53s"></path>
+<path class="street" pathLength="1" d="M854,563 856,563 893,603 898,606 906,617 917,622 923,631 946,657" style="animation-delay:0.54s; animation-duration: 0.77s"></path>
+<path class="street" pathLength="1" d="M752,641 734,641 733,642 732,652 729,669 729,676 730,682 729,701" style="animation-delay:0.56s; animation-duration: 0.64s"></path>
+<path class="street" pathLength="1" d="M923,312 927,313 944,313 980,316 989,313" style="animation-delay:0.56s; animation-duration: 0.61s"></path>
+<path class="street" pathLength="1" d="M424,477 420,480 414,502 416,515" style="animation-delay:0.56s; animation-duration: 0.55s"></path>
+<path class="street" pathLength="1" d="M414,457 409,454 400,444 380,432" style="animation-delay:0.57s; animation-duration: 0.55s"></path>
+<path class="street" pathLength="1" d="M733,654 747,650 799,655" style="animation-delay:0.58s; animation-duration: 0.61s"></path>
+<path class="street" pathLength="1" d="M417,302 390,284 386,279 346,247 341,245 313,225 310,221 301,217" style="animation-delay:0.58s; animation-duration: 0.80s"></path>
+<path class="street" pathLength="1" d="M947,444 954,457 954,463 950,472 949,478 966,496" style="animation-delay:0.60s; animation-duration: 0.60s"></path>
+<path class="street" pathLength="1" d="M421,267 404,290" style="animation-delay:0.60s; animation-duration: 0.52s"></path>
+<path class="street" pathLength="1" d="M955,384 1003,388 1020,388 1027,390 1154,400" style="animation-delay:0.60s; animation-duration: 0.93s"></path>
+<path class="street" pathLength="1" d="M420,264 383,237 375,236 327,200" style="animation-delay:0.61s; animation-duration: 0.72s"></path>
+<path class="street" pathLength="1" d="M413,506 407,508 395,519 394,523 386,534 360,549 310,593" style="animation-delay:0.61s; animation-duration: 0.78s"></path>
+<path class="street" pathLength="1" d="M923,534 918,553 930,602" style="animation-delay:0.61s; animation-duration: 0.62s"></path>
+<path class="street" pathLength="1" d="M947,279 950,265 956,261 959,254 959,250 961,247 959,238 960,228" style="animation-delay:0.63s; animation-duration: 0.58s"></path>
+<path class="street" pathLength="1" d="M969,340 944,346 909,389 905,399 905,408 910,413 944,441 955,443 979,450" style="animation-delay:0.64s; animation-duration: 0.90s"></path>
+<path class="street" pathLength="1" d="M386,283 360,288 347,284 328,267 313,258 302,248" style="animation-delay:0.66s; animation-duration: 0.68s"></path>
+<path class="street" pathLength="1" d="M394,518 348,526" style="animation-delay:0.66s; animation-duration: 0.56s"></path>
+<path class="street" pathLength="1" d="M892,606 871,630 867,631" style="animation-delay:0.66s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M407,235 407,239 388,265" style="animation-delay:0.66s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M951,250 928,242 919,236 905,223 826,115 809,96" style="animation-delay:0.67s; animation-duration: 0.96s"></path>
+<path class="street" pathLength="1" d="M707,78 730,68 734,61 733,56 739,42 746,34 751,30 753,30" style="animation-delay:0.68s; animation-duration: 0.62s"></path>
+<path class="street" pathLength="1" d="M932,572 939,580 942,588 943,599 945,604" style="animation-delay:0.68s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M702,706 704,704 710,702 741,704" style="animation-delay:0.68s; animation-duration: 0.55s"></path>
+<path class="street" pathLength="1" d="M406,561 405,579 399,609 399,616 405,647 404,663" style="animation-delay:0.68s; animation-duration: 0.70s"></path>
+<path class="street" pathLength="1" d="M836,664 856,666 869,670 871,673" style="animation-delay:0.68s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M954,540 950,545 940,578" style="animation-delay:0.68s; animation-duration: 0.55s"></path>
+<path class="street" pathLength="1" d="M960,252 987,258 1048,254 1058,255 1073,260 1093,271 1127,302 1131,303 1145,316 1148,321" style="animation-delay:0.68s; animation-duration: 0.95s"></path>
+<path class="street" pathLength="1" d="M867,647 882,661 885,666 888,667 899,678" style="animation-delay:0.69s; animation-duration: 0.56s"></path>
+<path class="street" pathLength="1" d="M988,461 986,467 983,472 976,500" style="animation-delay:0.69s; animation-duration: 0.55s"></path>
+<path class="street" pathLength="1" d="M451,626 446,625 430,617 402,605 391,595 388,586" style="animation-delay:0.69s; animation-duration: 0.64s"></path>
+<path class="street" pathLength="1" d="M488,126 484,120 478,117 478,114 458,91 445,70 441,66 422,40 410,26 392,1 389,0" style="animation-delay:0.69s; animation-duration: 0.84s"></path>
+<path class="street" pathLength="1" d="M992,340 996,339 1013,330 1052,321 1057,322 1064,322" style="animation-delay:0.69s; animation-duration: 0.63s"></path>
+<path class="street" pathLength="1" d="M987,470 1022,470" style="animation-delay:0.69s; animation-duration: 0.53s"></path>
+<path class="street" pathLength="1" d="M359,477 347,523 343,531 341,532 336,529 317,529 303,536 298,537 295,534 295,524 293,521 274,517" style="animation-delay:0.70s; animation-duration: 0.79s"></path>
+<path class="street" pathLength="1" d="M348,427 344,429 301,437 295,443 291,451 291,457 296,462" style="animation-delay:0.70s; animation-duration: 0.64s"></path>
+<path class="street" pathLength="1" d="M990,311 987,296 992,294 997,295 1009,302 1017,302 1031,298 1040,293 1053,292 1064,297 1064,301 1060,306" style="animation-delay:0.70s; animation-duration: 0.70s"></path>
+<path class="street" pathLength="1" d="M800,86 797,85 786,78 769,71 736,60" style="animation-delay:0.71s; animation-duration: 0.62s"></path>
+<path class="street" pathLength="1" d="M982,508 990,516 1036,558 1045,569 1059,574 1069,574 1073,573 1089,549 1105,529 1115,532 1122,532 1131,523 1176,554 1228,576 1241,578" style="animation-delay:0.71s; animation-duration: 1.23s"></path>
+<path class="street" pathLength="1" d="M910,622 899,633 881,670" style="animation-delay:0.71s; animation-duration: 0.59s"></path>
+<path class="street" pathLength="1" d="M601,714 602,719 597,737 595,755" style="animation-delay:0.71s; animation-duration: 0.55s"></path>
+<path class="street" pathLength="1" d="M419,175 430,159 444,141" style="animation-delay:0.71s; animation-duration: 0.55s"></path>
+<path class="street" pathLength="1" d="M466,655 461,656 451,664 440,668 415,670 403,665 392,666" style="animation-delay:0.72s; animation-duration: 0.64s"></path>
+<path class="street" pathLength="1" d="M897,644 902,646 918,663 918,666 913,672" style="animation-delay:0.72s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M726,57 720,54 688,46 678,42 601,19 575,8" style="animation-delay:0.72s; animation-duration: 0.83s"></path>
+<path class="street" pathLength="1" d="M773,67 782,28" style="animation-delay:0.73s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M334,320 325,320 318,317 315,313 281,291" style="animation-delay:0.74s; animation-duration: 0.60s"></path>
+<path class="street" pathLength="1" d="M340,282 326,298 317,312" style="animation-delay:0.75s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M443,121 410,121 403,125" style="animation-delay:0.76s; animation-duration: 0.55s"></path>
+<path class="street" pathLength="1" d="M982,566 969,584 961,601" style="animation-delay:0.76s; animation-duration: 0.55s"></path>
+<path class="street" pathLength="1" d="M325,295 310,284 307,283 304,281 303,272 289,262" style="animation-delay:0.77s; animation-duration: 0.57s"></path>
+<path class="street" pathLength="1" d="M954,622 954,627 958,634 959,642 978,671 982,674 992,675 995,679 999,680 999,699 1003,703 1025,716 1030,717" style="animation-delay:0.78s; animation-duration: 0.77s"></path>
+<path class="street" pathLength="1" d="M960,623 962,623 980,633 1001,653 1002,655 1008,658 1031,680" style="animation-delay:0.79s; animation-duration: 0.67s"></path>
+<path class="street" pathLength="1" d="M999,564 1017,577 1047,589 1058,591 1063,590 1063,576" style="animation-delay:0.79s; animation-duration: 0.65s"></path>
+<path class="street" pathLength="1" d="M458,691 447,688 437,687 417,690 411,686 410,680 406,676 403,676 390,667 384,664 380,658 370,654 359,645 349,645 346,640 338,636 332,635 325,627 319,624 306,621 287,620 287,618" style="animation-delay:0.79s; animation-duration: 0.93s"></path>
+<path class="street" pathLength="1" d="M456,90 437,90 420,91 415,98" style="animation-delay:0.80s; animation-duration: 0.55s"></path>
+<path class="street" pathLength="1" d="M356,587 353,587 313,607 290,613 285,617 235,640 231,641 220,650 174,668 169,674 160,677 149,688 137,710 124,724 113,730 107,742" style="animation-delay:0.80s; animation-duration: 1.17s"></path>
+<path class="street" pathLength="1" d="M694,765 693,787 681,800 680,803 683,807 684,813 695,826 704,843 705,851 716,867" style="animation-delay:0.80s; animation-duration: 0.73s"></path>
+<path class="street" pathLength="1" d="M549,747 557,747 567,753 570,756 571,762 576,772 584,781 588,783" style="animation-delay:0.81s; animation-duration: 0.59s"></path>
+<path class="street" pathLength="1" d="M1006,572 997,596 984,621 983,632" style="animation-delay:0.81s; animation-duration: 0.60s"></path>
+<path class="street" pathLength="1" d="M857,723 850,739 850,743 855,748 861,748" style="animation-delay:0.81s; animation-duration: 0.53s"></path>
+<path class="street" pathLength="1" d="M863,723 863,761 864,765" style="animation-delay:0.82s; animation-duration: 0.55s"></path>
+<path class="street" pathLength="1" d="M873,720 921,713 922,723 912,737 908,739 898,736" style="animation-delay:0.83s; animation-duration: 0.67s"></path>
+<path class="street" pathLength="1" d="M871,721 872,763 886,796 884,810" style="animation-delay:0.83s; animation-duration: 0.67s"></path>
+<path class="street" pathLength="1" d="M988,618 1015,632 1020,633 1038,641" style="animation-delay:0.83s; animation-duration: 0.58s"></path>
+<path class="street" pathLength="1" d="M610,775 618,779 626,799 635,814 640,818 653,826 663,827 672,836 688,839 700,848 703,849" style="animation-delay:0.83s; animation-duration: 0.75s"></path>
+<path class="street" pathLength="1" d="M898,710 900,724 895,738 894,762" style="animation-delay:0.84s; animation-duration: 0.58s"></path>
+<path class="street" pathLength="1" d="M446,67 444,2 439,1 417,15 407,27 364,101 364,105" style="animation-delay:0.85s; animation-duration: 0.93s"></path>
+<path class="street" pathLength="1" d="M327,198 324,190 293,143 265,121 260,119 245,105 236,102 202,76 173,49 167,46 116,5" style="animation-delay:0.85s; animation-duration: 1.14s"></path>
+<path class="street" pathLength="1" d="M325,200 303,237 302,242" style="animation-delay:0.85s; animation-duration: 0.56s"></path>
+<path class="street" pathLength="1" d="M975,129 977,105 975,87 977,0" style="animation-delay:0.86s; animation-duration: 0.76s"></path>
+<path class="street" pathLength="1" d="M381,664 362,668 349,669 344,668 333,662 308,667" style="animation-delay:0.86s; animation-duration: 0.63s"></path>
+<path class="street" pathLength="1" d="M958,673 974,692 975,696 999,720 1001,720" style="animation-delay:0.86s; animation-duration: 0.60s"></path>
+<path class="street" pathLength="1" d="M787,776 774,796 766,804 765,809 761,811" style="animation-delay:0.86s; animation-duration: 0.56s"></path>
+<path class="street" pathLength="1" d="M588,786 584,796 584,806 588,811 589,823 586,831 575,824 546,822 537,816 525,812 520,807 515,806" style="animation-delay:0.87s; animation-duration: 0.75s"></path>
+<path class="street" pathLength="1" d="M287,263 279,279 280,289 278,298 276,299 263,297" style="animation-delay:0.87s; animation-duration: 0.58s"></path>
+<path class="street" pathLength="1" d="M312,190 312,195 302,213 298,217 292,229 290,230" style="animation-delay:0.89s; animation-duration: 0.56s"></path>
+<path class="street" pathLength="1" d="M923,725 932,725 969,739 989,738" style="animation-delay:0.89s; animation-duration: 0.61s"></path>
+<path class="street" pathLength="1" d="M1045,589 1037,667 1035,677 1030,688 1032,711 1030,724" style="animation-delay:0.90s; animation-duration: 0.77s"></path>
+<path class="street" pathLength="1" d="M268,268 257,289 203,316 186,326 147,376 131,392 121,399 102,408 88,413 74,415 57,414 53,417 48,417 33,415 0,416" style="animation-delay:0.91s; animation-duration: 1.23s"></path>
+<path class="street" pathLength="1" d="M1001,658 987,694" style="animation-delay:0.91s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M267,267 258,265 229,264 215,256 194,270 189,276 169,277 166,281" style="animation-delay:0.91s; animation-duration: 0.72s"></path>
+<path class="street" pathLength="1" d="M355,107 349,115 300,160 232,195 157,230 136,238 114,241 97,240 55,253 33,256 26,258 14,265 1,268 0,270" style="animation-delay:0.92s; animation-duration: 1.40s"></path>
+<path class="street" pathLength="1" d="M500,787 512,802 513,804 508,801 507,805 514,808 516,811 521,813" style="animation-delay:0.93s; animation-duration: 0.57s"></path>
+<path class="street" pathLength="1" d="M336,685 304,687 297,693 288,693 279,697 270,698 256,705 244,704 238,706 234,702 226,702 212,715 207,715 200,709 195,709 193,712 193,716 196,729 198,730 207,731 213,735 217,743 219,753 231,766" style="animation-delay:0.96s; animation-duration: 1.00s"></path>
+<path class="street" pathLength="1" d="M522,815 525,825 526,826 534,825 535,833" style="animation-delay:0.96s; animation-duration: 0.52s"></path>
+<path class="street" pathLength="1" d="M1123,294 1138,282 1175,244 1186,243 1189,238 1193,236 1230,204 1238,199 1240,199 1271,159 1278,154" style="animation-delay:0.99s; animation-duration: 0.96s"></path>
+<path class="street" pathLength="1" d="M230,517 224,520 214,521 214,530 209,542 206,556 201,564 193,571 179,579 166,598 146,608 143,612 145,615 144,619 136,620 130,630" style="animation-delay:0.99s; animation-duration: 0.85s"></path>
+<path class="street" pathLength="1" d="M1129,322 1147,322 1150,324 1152,327 1156,327 1180,325" style="animation-delay:0.99s; animation-duration: 0.58s"></path>
+<path class="street" pathLength="1" d="M211,357 206,352 205,346 202,344 191,339 192,336 195,333" style="animation-delay:0.99s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M220,289 211,289 209,282 203,282 201,286" style="animation-delay:0.99s; animation-duration: 0.51s"></path>
+<path class="street" pathLength="1" d="M529,836 527,845 531,852 529,867 528,867" style="animation-delay:1.00s; animation-duration: 0.53s"></path>
+<path class="street" pathLength="1" d="M330,63 329,66 314,80 303,80 299,92 267,120" style="animation-delay:1.02s; animation-duration: 0.66s"></path>
+<path class="street" pathLength="1" d="M330,60 313,41 311,0" style="animation-delay:1.02s; animation-duration: 0.61s"></path>
+<path class="street" pathLength="1" d="M199,287 178,284 159,283 152,281 144,276 139,276 106,266 95,265 60,267 26,276 0,286" style="animation-delay:1.04s; animation-duration: 0.94s"></path>
+<path class="street" pathLength="1" d="M1190,315 1185,282 1186,272 1179,246 1180,233 1175,198 1174,195 1172,169 1151,0" style="animation-delay:1.12s; animation-duration: 1.21s"></path>
+<path class="street" pathLength="1" d="M1077,59 1118,92 1146,110 1147,118 1142,128 1142,132 1143,134 1166,133" style="animation-delay:1.12s; animation-duration: 0.77s"></path>
+<path class="street" pathLength="1" d="M130,363 108,375 97,380 95,382 71,396 54,404" style="animation-delay:1.17s; animation-duration: 0.66s"></path>
+<path class="street" pathLength="1" d="M130,291 117,297 83,305 56,317 52,320" style="animation-delay:1.18s; animation-duration: 0.65s"></path>
+<path class="street" pathLength="1" d="M1094,748 1098,755 1097,761 1085,781 1072,810" style="animation-delay:1.18s; animation-duration: 0.61s"></path>
+<path class="street" pathLength="1" d="M230,743 233,754 240,757 250,771 251,786 257,799 257,804 252,812 252,822 251,825 243,822 231,827 234,843 233,846 229,850 229,854 237,862 246,864 255,863 260,867" style="animation-delay:1.21s; animation-duration: 0.88s"></path>
+<path class="street" pathLength="1" d="M220,49 211,28 198,6 192,0 190,0" style="animation-delay:1.22s; animation-duration: 0.59s"></path>
+<path class="street" pathLength="1" d="M1223,596 1221,598 1217,614 1216,628" style="animation-delay:1.26s; animation-duration: 0.53s"></path>
+<path class="street" pathLength="1" d="M1135,755 1141,760 1170,794 1176,793 1183,770" style="animation-delay:1.26s; animation-duration: 0.65s"></path>
+<path class="street" pathLength="1" d="M1220,612 1237,610 1246,607 1255,608 1256,602 1255,595" style="animation-delay:1.26s; animation-duration: 0.56s"></path>
+<path class="street" pathLength="1" d="M1271,327 1281,334 1313,337" style="animation-delay:1.29s; animation-duration: 0.56s"></path>
+<path class="street" pathLength="1" d="M1298,300 1359,271" style="animation-delay:1.35s; animation-duration: 0.61s"></path>
+<path class="street" pathLength="1" d="M1196,764 1203,767 1248,770 1250,772 1355,790 1359,792" style="animation-delay:1.38s; animation-duration: 0.85s"></path>
+<path class="street" pathLength="1" d="M1278,151 1280,144 1292,125 1295,118" style="animation-delay:1.40s; animation-duration: 0.54s"></path>
+<path class="street" pathLength="1" d="M1280,153 1359,162" style="animation-delay:1.40s; animation-duration: 0.64s"></path>
+<path class="street" pathLength="1" d="M21,299 12,291 9,285 0,278 0,274" style="animation-delay:1.41s; animation-duration: 0.53s"></path>
+<path class="street" pathLength="1" d="M114,5 40,79" style="animation-delay:1.46s; animation-duration: 0.70s"></path>
+<path class="street" pathLength="1" d="M105,785 93,797 92,805 88,811 87,817 78,824 75,836 70,839 66,850 51,858" style="animation-delay:1.48s; animation-duration: 0.68s"></path>
+<path class="street" pathLength="1" d="M79,785 82,796 82,802 78,811 64,820 49,820 44,823 11,867" style="animation-delay:1.53s; animation-duration: 0.74s"></path></g>
+<g fill="none" stroke="#6f9fdc" stroke-width="4" stroke-linejoin="round">
+<path class="street" pathLength="1" d="M385,216 365,262 423,306 485,337 543,360 595,372 641,384 698,416 688,452 768,537 795,585 828,614 858,639 876,680 863,713 863,779" style="animation-delay:1.10s; animation-duration: 1.7s"></path>
+<path class="street" pathLength="1" d="M450,132 496,135 521,166 554,208 580,240 606,288 645,312 652,342 645,378 631,441 643,496 641,533 620,608" style="animation-delay:1.25s; animation-duration: 1.7s"></path>
+<path class="street" pathLength="1" d="M302,472 328,460 360,465 421,466 482,495 554,491 594,448 628,435 667,440 705,426 751,390 775,355 807,339 855,321 912,309" style="animation-delay:1.40s; animation-duration: 1.7s"></path>
+<path class="street" pathLength="1" d="M385,216 365,262 423,306 485,337 543,360 595,372 641,384 698,416 688,452 768,537 795,585 828,614 858,639 908,682 953,667 955,611 988,557 1021,509 1047,440" style="animation-delay:1.55s; animation-duration: 1.7s"></path></g>
+<g class="stops" fill="#0f2650" stroke="#a8d4ff" stroke-width="1.8"><circle cx="594" cy="448" r="4.4"></circle><circle cx="953" cy="667" r="4.4"></circle><circle cx="1021" cy="509" r="4.4"></circle><circle cx="485" cy="337" r="4.4"></circle><circle cx="912" cy="309" r="4.4"></circle><circle cx="385" cy="216" r="4.4"></circle><circle cx="450" cy="132" r="4.4"></circle><circle cx="543" cy="360" r="4.4"></circle><circle cx="496" cy="135" r="4.4"></circle><circle cx="855" cy="321" r="4.4"></circle><circle cx="554" cy="491" r="4.4"></circle><circle cx="606" cy="288" r="4.4"></circle><circle cx="775" cy="355" r="4.4"></circle><circle cx="988" cy="557" r="4.4"></circle><circle cx="423" cy="306" r="4.4"></circle><circle cx="863" cy="779" r="4.4"></circle><circle cx="828" cy="614" r="4.4"></circle><circle cx="645" cy="312" r="4.4"></circle><circle cx="698" cy="416" r="4.4"></circle><circle cx="482" cy="495" r="4.4"></circle><circle cx="858" cy="639" r="4.4"></circle><circle cx="652" cy="342" r="4.4"></circle><circle cx="595" cy="372" r="4.4"></circle><circle cx="631" cy="441" r="4.4"></circle><circle cx="667" cy="440" r="4.4"></circle><circle cx="955" cy="611" r="4.4"></circle><circle cx="908" cy="682" r="4.4"></circle><circle cx="580" cy="240" r="4.4"></circle><circle cx="521" cy="166" r="4.4"></circle><circle cx="360" cy="465" r="4.4"></circle><circle cx="641" cy="384" r="4.4"></circle><circle cx="645" cy="378" r="4.4"></circle><circle cx="751" cy="390" r="4.4"></circle><circle cx="302" cy="472" r="4.4"></circle><circle cx="620" cy="608" r="4.4"></circle><circle cx="628" cy="435" r="4.4"></circle><circle cx="795" cy="585" r="4.4"></circle><circle cx="421" cy="466" r="4.4"></circle><circle cx="768" cy="537" r="4.4"></circle><circle cx="641" cy="533" r="4.4"></circle><circle cx="1047" cy="440" r="4.4"></circle><circle cx="554" cy="208" r="4.4"></circle><circle cx="328" cy="460" r="4.4"></circle><circle cx="876" cy="680" r="4.4"></circle><circle cx="863" cy="713" r="4.4"></circle><circle cx="705" cy="426" r="4.4"></circle><circle cx="807" cy="339" r="4.4"></circle><circle cx="688" cy="452" r="4.4"></circle><circle cx="365" cy="262" r="4.4"></circle><circle cx="643" cy="496" r="4.4"></circle></g></svg>
