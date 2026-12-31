@@ -110,31 +110,72 @@ footer {
   height: 32px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  padding: 0 var(--space);
+  gap: 4px 20px;
+  padding: 0 220px 0 var(--space); /* Netlify's badge covers the right corner */
   background: var(--panel);
   font-size: 13px;
   white-space: nowrap;
 }
 
-#map .maplibregl-ctrl-bottom-right { right: 10px; bottom: 8px; }
+#map .maplibregl-ctrl-top-right { right: 10px; top: 74px; }
 .pin { width: 34px; height: 46px; filter: drop-shadow(0 3px 2px rgb(3 10 24 / 50%)); }
 
-/* Phones and narrow windows: the map on top, everything else below it. */
-@media (max-width: 1080px) {
+/* Smaller desktop windows: older screens, or Windows set to bigger text.
+   The same layout with smaller cards, so the map stays big. */
+@media (max-width: 1180px), (max-height: 700px) {
+  :root { --space: 12px; }
+  body { font-size: 15px; }
+  #answer { width: 270px; max-height: calc(100% - 140px); overflow: auto; padding: 12px 14px; }
+  h1 { font-size: 23px; }
+  h2 { font-size: 22px; }
+  #start, #result, #trains, #directions { gap: 6px; }
+  #trains label, #directions li { font-size: 14.5px; }
+  #hour { height: 36px; }
+  .small { font-size: 12.5px; }
+  #close { right: 2px; top: 0; }
+  #find { width: 210px; height: 42px; }
+  #language { width: 46px; height: 42px; }
+  #map .maplibregl-ctrl-top-right { right: 2px; top: 56px; }
+  #reach { bottom: 50px; gap: 12px; padding: 8px 14px 8px 8px; }
+  #minutes button { width: 54px; height: 50px; }
+  #minutes b { font-size: 22px; }
+  #minutes span { margin-top: 1px; font-size: 12.5px; }
+  #percent { min-width: 88px; font-size: 34px; }
+  #people { width: 140px; font-size: 13.5px; line-height: 1.25; }
+  #legend { bottom: 50px; gap: 3px; padding: 7px 10px; font-size: 13px; }
+  #legend i { width: 14px; height: 14px; }
+  #map { bottom: 40px; }
+  footer { height: 40px; flex-wrap: wrap; align-content: center; gap: 0 20px; font-size: 12px; line-height: 1.35; }
+}
+@media (max-width: 940px) {
+  #reach { left: 176px; bottom: 62px; transform: none; } /* above Netlify's badge */
+  footer { font-size: 11px; }
+}
+
+/* Phones: the map on top, everything else below it. */
+@media (max-width: 700px) {
+  :root { --space: 20px; }
+  body { font-size: 17px; }
   body { height: auto; min-height: 100dvh; overflow: auto; background: #f3f8fc; }
   main { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 12px; padding: 12px; }
   #map { position: relative; inset: auto; height: 52dvh; margin: -12px -12px 0; order: 1; }
-  #answer, #top, #reach, #legend, footer { position: static; order: 2; width: auto; transform: none; box-shadow: none; }
+  #answer, #top, #reach, #legend, footer { position: static; order: 2; width: auto; max-height: none; transform: none; box-shadow: none; }
+  #answer { padding: 18px 20px; }
+  h1 { font-size: 32px; }
+  h2 { font-size: 28px; }
+  #find, #language, #hour { height: 48px; }
+  #map .maplibregl-ctrl-top-right { right: 2px; top: 2px; }
   #top { order: 1; }
   #find { flex: 1; width: auto; min-width: 0; border: 1px solid #76879e; }
   #language { border: 1px solid #76879e; }
-  #reach { flex-wrap: wrap; gap: 12px; }
+  #reach { flex-wrap: wrap; gap: 12px; padding: 12px; }
   #minutes { flex: 1 0 100%; }
-  #minutes button { flex: 1; }
+  #minutes button { flex: 1; height: 64px; }
+  #minutes b { font-size: 30px; }
+  #percent { font-size: 48px; }
+  #people { font-size: 16px; }
   #percent { min-width: 0; }
   #people { flex: 1; }
   #legend { display: flex; flex-wrap: wrap; gap: 6px 18px; }
-  footer { height: auto; flex-wrap: wrap; padding: 8px 0; background: none; white-space: normal; }
+  footer { height: auto; flex-wrap: wrap; padding: 8px 0 60px; background: none; white-space: normal; }
 }

@@ -90,3 +90,42 @@ test("the phone doesn't break", async ({ page }) => {
   await page.mouse.click(60, 380);
   await expect(page.locator("#result-title")).toBeVisible();
 });
+
+// Older screens, and Windows set to bigger text, make a desktop window smaller than you expect.
+const DESKTOPS = [[1920, 950], [1366, 650], [1067, 480], [1050, 620], [911, 430], [800, 560]];
+
+for (const [width, height] of DESKTOPS) {
+  test(`a ${width} by ${height} desktop window gets the big map`, async ({ page }) => {
+    await open(page, { width, height });
+    await picture(page, `desktop-${width}x${height}`);
+    const box = (id) => page.locator(id).boundingBox();
+
+    const map = await box("#map");
+    expect(map.width * map.height).toBeGreaterThan(width * height * 0.85);
+    expect(await page.evaluate(() => document.documentElement.scrollHeight)).toBeLessThanOrEqual(height);
+
+    // The map credits stay readable, clear of Netlify's badge.
+    const credit = await page.locator('footer a[href*="openstreetmap.org"]').boundingBox();
+    expect(credit.x + credit.width).toBeLessThan(width - 212);
+    expect(credit.y + credit.height).toBeLessThanOrEqual(height);
+
+    // The cards stay on the screen, clear of each other, and leave most of the map free.
+    await chooseStation(page, "Опълченска"); // the tallest card
+    await picture(page, `desktop-${width}x${height}-station`);
+    const cards = await Promise.all(["#answer", "#top", "#reach", "#legend"].map(box));
+    const badge = { x: width - 212, y: height - 58, width: 212, height: 58 }; // "Powered by Netlify"
+    let covered = 0;
+    for (const [i, a] of cards.entries()) {
+      expect(a.x).toBeGreaterThanOrEqual(0);
+      expect(a.x + a.width).toBeLessThanOrEqual(width);
+      expect(a.y + a.height).toBeLessThanOrEqual(height);
+      covered += a.width * a.height;
+      for (const b of [...cards.slice(i + 1), badge]) {
+        const apart = a.x + a.width <= b.x || b.x + b.width <= a.x
+          || a.y + a.height <= b.y || b.y + b.height <= a.y;
+        expect(apart).toBe(true);
+      }
+    }
+    expect(covered).toBeLessThan(width * height * 0.45);
+  });
+}

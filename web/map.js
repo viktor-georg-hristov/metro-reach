@@ -297,10 +297,12 @@ function makePin() {
 }
 
 // Leave room for the cards that float over the map on a wide window.
-const wide = () => innerWidth > 1080;
-const room = () => (wide()
-  ? { top: 40, right: 70, bottom: 60, left: 330 }
-  : { top: 24, right: 24, bottom: 24, left: 24 });
+const phone = () => innerWidth <= 700;
+const room = () => {
+  if (phone()) return { top: 24, right: 24, bottom: 24, left: 24 };
+  const share = Math.min(1, innerWidth / 1360); // smaller windows have smaller cards
+  return { top: 30, right: 60 * share, bottom: innerWidth > 1180 ? 40 : 84, left: 330 * share };
+};
 
 function wholeCity() {
   const bounds = new maplibregl.LngLatBounds();
@@ -377,8 +379,15 @@ async function start() {
       pitchWithRotate: false,
     });
     map.touchZoomRotate.disableRotation();
-    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
     pin = makePin();
+
+    // Fit the city again when the window changes size, unless the visitor has moved the map.
+    let moved = false;
+    map.on("movestart", (event) => (moved ||= Boolean(event.originalEvent) || answer !== null));
+    map.on("resize", () => {
+      if (!moved) map.fitBounds(wholeCity(), { padding: room(), animate: false });
+    });
 
     let ready = false;
     map.on("load", () => {

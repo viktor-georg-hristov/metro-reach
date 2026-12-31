@@ -108,3 +108,4 @@ If you rename the repo to `metrodex`, do it **before** sharing the link: the sit
 | 2026-12-31 | Scope | done | Metro lines and opening animation moved into v1; their files are ready |
 | 2026-12-31 | M1 to M5 | in progress | Code for all five is in place and 11 tests pass. Still to do: check it on the real map, then answer each "Know" question. Region list still after launch |
 | 2026-12-31 | Playwright and Netlify | in progress | Back in scope. 7 browser tests, each saving a picture. Netlify over Vercel: previews are easier to share |
+| 2026-12-31 | Smaller desktop windows | done | Large Windows text made a full HD screen count as a phone. The phone layout now starts at 700 px, not 1080. 6 desktop sizes tested |
